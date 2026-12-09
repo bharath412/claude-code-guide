@@ -1,5 +1,6 @@
 {
   "name": "claude-code-field-guide",
+  "main": "worker/index.js",
   "compatibility_date": "2026-12-09",
-  "assets": { "directory": "./dist" }
+  "assets": { "directory": "./dist", "binding": "ASSETS" }
 }
