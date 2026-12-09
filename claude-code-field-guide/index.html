@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A hands-on masterclass for working with Claude Code. Explore models, manage context, build precise prompts, and practice your workflow." />
+    <meta name="theme-color" content="#090b10" />
+    <link rel="icon" type="image/svg+xml" href="/mark.svg" />
+    <title>Claude Code Field Guide</title>
+    <script>
+      document.documentElement.classList.add('js');
+      try {
+        const preferences = localStorage;
+        const root = document.documentElement;
+        const theme = preferences.getItem('field-guide-theme');
+        const size = preferences.getItem('field-guide-size');
+        if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+        if (['small', 'standard', 'large'].includes(size)) root.dataset.size = size;
+        if (preferences.getItem('field-guide-focus') === 'true') root.dataset.focus = 'true';
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"><!--field-guide-content--></div>
+    <script type="module" src="/src/entry-client.jsx"></script>
+  </body>
+</html>
